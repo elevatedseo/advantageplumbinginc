@@ -3,6 +3,8 @@ export const site = {
   tagline: 'Your In-Home Plumbing Specialist',
   phoneDisplay: '(402) 614-2673',
   phoneHref: 'tel:+14026142673',
+  legalName: 'Advantage Plumbing Inc',
+  address: { street: '6056 Wenninghoff Rd', city: 'Omaha', region: 'NE', postalCode: '68134' },
   serviceArea: 'Omaha, Bellevue, Council Bluffs, IA and surrounding areas',
   hours: [
     ['Monday–Friday', '8:00 AM–4:30 PM'],

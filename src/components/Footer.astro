@@ -63,6 +63,7 @@ import { navigation, services, site, trustPoints } from '../data/site';
     <div class="footer-contact">
       <h2>Contact</h2>
       <a class="footer-phone" href={site.phoneHref}>{site.phoneDisplay}</a>
+      <address class="footer-address">{site.legalName}<br />{site.address.street}<br />{site.address.city}, {site.address.region} {site.address.postalCode}</address>
       <dl>
         {site.hours.map(([days, time]) => <div><dt>{days}</dt><dd>{time}</dd></div>)}
       </dl>
@@ -150,4 +151,5 @@ import { navigation, services, site, trustPoints } from '../data/site';
   .secured:hover { border-color: rgba(255,255,255,.4); }
   @media (max-width: 960px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 560px) { .footer-grid { grid-template-columns: 1fr; } }
+  .footer-address{font-style:normal;margin:.35rem 0 .6rem;line-height:1.5}
 </style>
